@@ -33,6 +33,11 @@ body {
   margin-bottom: 1.75rem;
 }
 
+.hero .btn-print {
+  margin-top: 1rem;
+  display: inline-block;
+}
+
 .hero-top {
   display: flex;
   justify-content: space-between;

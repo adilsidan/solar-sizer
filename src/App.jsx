@@ -80,17 +80,16 @@ function App() {
 
   return (
     <div className="container">
-      <header className="hero">
-        <div className="hero-top">
-          <span className="badge">EEE Sizing Tool • v1.0</span>
-          <button className="btn-print no-print" onClick={() => window.print()}>
-            Print / Save PDF
-          </button>
-        </div>
-        <h1>Solar &amp; Inverter Sizing Calculator</h1>
-        <p>Add your appliances and tune system parameters to size a real-world setup.</p>
-      </header>
-
+<header className="hero">
+  <div className="hero-top">
+    <span className="badge">EEE Sizing Tool • v1.0</span>
+  </div>
+  <h1>Solar &amp; Inverter Sizing Calculator</h1>
+  <p>Add your appliances and tune system parameters to size a real-world setup.</p>
+  <button className="btn-print no-print" onClick={() => window.print()}>
+    Print / Save PDF
+  </button>
+</header>
       {/* Results Dashboard */}
       <section className="results-grid">
         <div className="card highlight accent-slate">
