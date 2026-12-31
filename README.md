@@ -4,7 +4,7 @@ A lightweight, interactive electrical engineering web tool for sizing off-grid/b
 
 **Live Demo:** [solar-sizer-topaz.vercel.app](https://solar-sizer-topaz.vercel.app/)
 
-![Solar & Inverter Sizing Calculator Preview](./public/solarscreenshot.jpg)
+![Solar & Inverter Sizing Calculator Preview](./public/solarscreenshot.png)
 
 ## Features
 - **Live Sizing Calculations:** Instant updates for Connected Load (W), Daily Energy (kWh/Wh), Inverter Rating (VA), Battery Capacity (Ah), and Solar Panel Array (W).
