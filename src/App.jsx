@@ -259,7 +259,7 @@ function App() {
           />
           <button type="submit">Add</button>
         </form>
-
+      <div className="table-wrap">
         <table>
           <thead>
             <tr>
@@ -291,6 +291,7 @@ function App() {
             ))}
           </tbody>
         </table>
+      </div>
       </section>
     </div>
   );

@@ -346,7 +346,19 @@ tr:last-child td {
   border-bottom: none;
 }
 
-/* Responsive tweak for phones */
+/* Keep table neatly scrollable inside the panel on phones */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent inputs from forcing grid columns wider than the card */
+.add-form input {
+  width: 100%;
+  min-width: 0;
+}
+/* tweaks for mobile view */ 
 @media (max-width: 640px) {
   .add-form {
     grid-template-columns: 1fr 1fr;
@@ -361,6 +373,20 @@ tr:last-child td {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.5rem;
+  }
+
+  /* Optional: make the 5th card span full width so there's no lonely gap */
+  .results-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .results-grid .card:last-child {
+    grid-column: span 2;
+  }
+
+  table {
+    min-width: 480px;
+    font-size: 0.84rem;
   }
 }
 
