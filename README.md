@@ -1,16 +1,24 @@
-# React + Vite
+# Solar & Inverter Sizing Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A lightweight, interactive electrical engineering web tool for sizing off-grid/backup solar, inverter, and battery systems.
 
-Currently, two official plugins are available:
+**Live Demo:** [solar-sizer-topaz.vercel.app](https://solar-sizer-topaz.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Live Sizing Calculations:** Instant updates for Connected Load (W), Daily Energy (kWh/Wh), Inverter Rating (VA), Battery Capacity (Ah), and Solar Panel Array (W).
+- **Market-Size Recommendations:** Suggests practical standard inverter VA and battery Ah ratings alongside exact calculated values.
+- **Visual Energy Breakdown:** Stacked horizontal bar showing each appliance's share of daily energy consumption.
+- **Quick-Add Presets:** One-click chips for common household appliances (LED Bulb, Ceiling Fan, Fridge, TV, Laptop, 1.5T AC).
+- **Printable PDF Report:** Clean `@media print` stylesheet for exporting a summary sheet.
 
-## React Compiler
+## Engineering Formulas
+- **Inverter Size (VA):** `(Total Load W / 0.8 PF) × 1.25 surge margin`
+- **Battery Bank (Ah):** `(Total Load W × Backup Hours) / (System Voltage × DoD × 0.85 inverter efficiency)`
+  - Lead-Acid DoD: `50%` | LiFePO4 DoD: `80%`
+- **Solar Array (W):** `Daily Wh / (Peak Sun Hours × 0.75 loss factor)`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+- React + Vite (JavaScript)
+- Pure CSS (responsive layout, glassmorphism cards, print stylesheet)
+- Oxlint
+- Deployed on Vercel
